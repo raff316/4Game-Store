@@ -1,0 +1,23 @@
+CATATAN: cara menambahkan gambar game SUDAH DIPERBARUI.
+
+Folder ini (src/assets/games/) TIDAK DIPAKAI LAGI.
+
+Sekarang menambahkan gambar game cukup lewat aplikasi:
+1. Buka halaman admin "Data Game".
+2. Klik tombol "Tambah" -> pilih gambar lewat jendela yang muncul
+   (boleh di-Cancel kalau tidak mau pakai gambar).
+3. Isi Nama Game, Genre, Harga, Developer, Tanggal Rilis.
+4. Klik "Simpan".
+
+Untuk mengganti gambar game yang sudah ada:
+1. Klik baris game di tabel.
+2. Klik tombol "Edit".
+3. Saat ditanya "Apakah ingin mengganti gambar game ini juga?", pilih Yes,
+   lalu pilih file gambar barunya.
+
+Gambar akan otomatis tersimpan di folder "gambar_game" (sejajar dengan
+folder src, build, dist -- di root project), JANGAN dihapus manual.
+
+Catatan: sebelum pakai fitur ini, jalankan dulu file
+JALANKAN_INI_DULU.sql (ada di root project) di phpMyAdmin,
+supaya tabel games punya kolom "gambar".
